@@ -61,7 +61,7 @@ footer {
 
 @media (max-width: 992px) {
     section {
-        padding-top: 0;
+        padding-top: 50px;
     }
     #hero {
         padding-top: 50px;
@@ -83,5 +83,318 @@ footer {
     .hero .col img {
         width: 400px;
     }
+}
+
+.tentang-kami {
+  background: #ffffff;
+  padding: 60px 0;
+}
+.tentang-kami .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tentang-kami .container:nth-child(1) {
+    --animate-delay: 0.5s;
+}
+
+.tentang-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 900px;
+}
+.tentang-img {
+  width: 250px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+.tentang-text {
+  font-size: 1.1rem;
+
+}
+.tentang-kami h2 {
+  font-size: 2.5rem;
+  margin-bottom: 32px;
+  color: #2c3e50;
+}
+
+.tentang-kami {
+    background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+    padding: 80px 0 40px 0;
+}
+.tentang-kami .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.tentang-hero {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+}
+.tentang-hero-img {
+    flex: 1 1 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tentang-img {
+    width: 320px;
+    max-width: 100%;
+    border-radius: 24px;
+
+    transition: transform 0.3s;
+}
+.tentang-img:hover {
+    transform: scale(1.05);
+}
+.tentang-hero-info {
+    flex: 2 1 400px;
+    background: rgba(255,255,255,0.85);
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+    padding: 32px;
+}
+.tentang-hero-info h2 {
+    font-size: 2.7rem;
+    color: #2c3e50;
+    margin-bottom: 18px;
+
+}
+.tentang-hero-info p {
+    font-size: 1.15rem;
+    color: #34495e;
+    margin-bottom: 16px;
+}
+.tentang-visi-misi {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+}
+.tentang-visi, .tentang-misi {
+    flex: 1 1 320px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+    padding: 28px;
+}
+.tentang-visi h3, .tentang-misi h3 {
+    color: #2980b9;
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+.tentang-visi p, .tentang-misi ul {
+    color: #34495e;
+    font-size: 1.08rem;
+}
+.tentang-misi ul {
+    padding-left: 20px;
+}
+.tentang-misi ul li {
+    margin-bottom: 8px;
+}
+.tentang-keunggulan {
+    margin-bottom: 48px;
+}
+.tentang-keunggulan h3 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin-bottom: 24px;
+    text-align: center;
+}
+.keunggulan-list {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.keunggulan-item {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+    padding: 28px 20px;
+    flex: 1 1 200px;
+    min-width: 200px;
+    max-width: 260px;
+    text-align: center;
+    transition: box-shadow 0.3s;
+}
+.keunggulan-item:hover {
+    box-shadow: 0 8px 32px rgba(44,62,80,0.15);
+}
+.keunggulan-item i {
+    font-size: 2.2rem;
+    color: #2980b9;
+    margin-bottom: 12px;
+}
+.keunggulan-item h4 {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+.keunggulan-item p {
+    color: #34495e;
+    font-size: 1rem;
+}
+.tentang-tim {
+    margin-bottom: 24px;
+}
+.tentang-tim h3 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin-bottom: 24px;
+    text-align: center;
+}
+.tim-list {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.tim-member {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+    padding: 24px 16px;
+    flex: 1 1 180px;
+    min-width: 180px;
+    max-width: 220px;
+    text-align: center;
+}
+.tim-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.12);
+}
+.tim-member h4 {
+    font-size: 1.1rem;
+    color: #2980b9;
+    margin-bottom: 4px;
+}
+.tim-member p {
+    color: #34495e;
+    font-size: 0.98rem;
+}
+@media (max-width: 900px) {
+    .tentang-hero, .tentang-visi-misi {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .tentang-hero-info, .tentang-visi, .tentang-misi {
+        padding: 18px;
+    }
+    .tentang-img {
+        width: 180px;
+    }
+    .keunggulan-list, .tim-list {
+        gap: 18px;
+    }
+}
+
+.tentang-sejarah, .tentang-nilai, .tentang-testimoni, .tentang-partner, .tentang-cta {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+    margin: 32px auto;
+    max-width: 1100px;
+    padding: 36px 24px;
+}
+.tentang-sejarah h3, .tentang-nilai h3, .tentang-testimoni h3, .tentang-partner h3, .tentang-cta h3 {
+    color: #2980b9;
+    font-size: 2rem;
+    margin-bottom: 18px;
+    text-align: center;
+}
+.nilai-list {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 18px;
+}
+.nilai-item {
+    background: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.06);
+    padding: 24px 16px;
+    flex: 1 1 180px;
+    min-width: 180px;
+    max-width: 220px;
+    text-align: center;
+}
+.nilai-item i {
+    font-size: 2rem;
+    color: #e67e22;
+    margin-bottom: 10px;
+}
+.nilai-item h4 {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin-bottom: 6px;
+}
+.nilai-item p {
+    color: #34495e;
+    font-size: 0.98rem;
+}
+.testimoni-list {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 18px;
+}
+.testimoni-item {
+    background: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.06);
+    padding: 24px 16px;
+    flex: 1 1 320px;
+    min-width: 220px;
+    max-width: 400px;
+    text-align: center;
+    font-style: italic;
+}
+.testimoni-item span {
+    display: block;
+    margin-top: 12px;
+    color: #2980b9;
+    font-size: 1rem;
+    font-style: normal;
+}
+.partner-list {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 18px;
+}
+.partner-img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.10);
+    background: #f9f9f9;
+    padding: 12px;
+}
+.tentang-cta .cta-box {
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+    padding: 32px 24px;
+    text-align: center;
+}
+.tentang-cta .btn {
+    margin-top: 18px;
+    font-size: 1.1rem;
+    padding: 10px 32px;
 }
 
